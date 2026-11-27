@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.comandosupremo.app",
+        "sha256_cert_fingerprints": ["DD:43:AB:FE:F5:0B:AE:09:D9:79:9E:EF:79:D1:97:BE:30:F0:60:A0:01:8C:15:5F:64:24:6E:4A:34:E7:19:A1"]
+      }
+    }]
